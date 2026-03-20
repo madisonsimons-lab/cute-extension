@@ -1,0 +1,53 @@
+body {
+  width: 260px;
+  height: 320px;
+  font-family: "Comic Sans MS", cursive;
+  text-align: center;
+  background: #ffd6e0;
+  overflow: hidden;
+}
+
+/* sparkles */
+.sparkles::before {
+  content: "✧ ✦ ✧ ✦ ✧";
+  position: absolute;
+  width: 100%;
+  animation: sparkleMove 5s linear infinite;
+  opacity: 0.4;
+}
+
+@keyframes sparkleMove {
+  0% { transform: translateY(-20px); }
+  100% { transform: translateY(300px); }
+}
+
+.container {
+  padding: 10px;
+}
+
+#quote {
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+/* pet */
+#pet {
+  font-size: 30px;
+  margin: 10px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#pet:active {
+  transform: scale(1.2);
+}
+
+button {
+  display: block;
+  margin: 5px auto;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: none;
+  background: rgb(234, 149, 206);
+  cursor: pointer;
+}
